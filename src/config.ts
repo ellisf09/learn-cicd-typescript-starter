@@ -3,7 +3,7 @@ dotenv.config();
 
 type Config = {
   db: DBConfig;
-  api: APIonfig;
+  api: APIConfig;
 };
 
 type APIConfig = {
